@@ -1,5 +1,15 @@
 # Grid-Forming Inverters: Stability Without Spinning Turbines
 
+> **Heads up: what this means in plain English**
+>
+> The electricity grid runs to a steady rhythm. If a power station or a line suddenly drops out, something has to push back straight away. Traditionally, the momentum of heavy spinning turbines did this.
+>
+> **What grid-forming means:** An inverter (electronics that convert electricity from batteries, solar panels or some wind turbines and transmission links into the form the grid uses) can control its output in two ways. Most older inverters simply follow the grid’s rhythm. A grid-forming inverter sets that rhythm itself and instantly pushes back against sudden shocks, much as a spinning turbine’s momentum does.
+>
+> **Caveats:** It cannot yet deliver as much fault current (the surge of current during a short circuit, which helps protection equipment detect the fault) as a heavy spinning machine. It only works if the batteries keep some charge in reserve. The rules and the experience of running this equipment are still young. The grid still needs some stability from somewhere.
+>
+> **How it will be optimised:** NESO (the organisation that runs Great Britain’s electricity system) can buy stability through its stability markets as a mix of grid-forming batteries, synchronous condensers (spinning machines that steady the grid without generating electricity) and remaining turbines, placing them where the grid is weakest. Grid-code requirements such as GC0137 (Great Britain’s technical specification for grid-forming equipment) set out how this equipment should behave, and batteries would hold some charge back for stability.
+
 **GRID STABILITY & POWER ELECTRONICS BRIEFING**
 
 *How batteries, HVDC converters and wind and solar plants can provide inertia, fault current and stability · January 2027 · Robin Smith*
